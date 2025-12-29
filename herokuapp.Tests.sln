@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "herokuapp.Tests", "herokuapp.Tests.csproj", "{8768F85C-EC1E-9DF4-B859-DDC8E6D595A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8768F85C-EC1E-9DF4-B859-DDC8E6D595A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8768F85C-EC1E-9DF4-B859-DDC8E6D595A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8768F85C-EC1E-9DF4-B859-DDC8E6D595A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8768F85C-EC1E-9DF4-B859-DDC8E6D595A0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC7DCAA3-20D8-4505-95D3-1A77C9E2EDF5}
+	EndGlobalSection
+EndGlobal
